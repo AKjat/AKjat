@@ -13,8 +13,8 @@ I build fast, reliable web and mobile products with React, from checkout and pay
 | Project | What it shows |
 | --- | --- |
 | [portfolio](https://github.com/AKjat/portfolio) · [live](https://akshitchoudhary.vercel.app) | Next.js App Router, TypeScript, SCSS modules, React Testing Library, CI |
-| [checkout-kit](https://github.com/AKjat/checkout-kit) · [live](https://checkout-kit-puce.vercel.app) | Multi-step checkout, promo rules, Razorpay test-mode payments, Storybook, Playwright |
-| [job-fit](https://github.com/AKjat/job-fit) · [live](https://job-fit-gilt.vercel.app) | Next.js + TypeScript, in-browser AI matching with Transformers.js in a Web Worker |
+| [checkout-kit](https://github.com/AKjat/checkout-kit) · [live](https://akshit-checkout-kit.vercel.app) | Multi-step checkout, promo rules, Razorpay test-mode payments, Storybook, Playwright |
+| [job-fit](https://github.com/AKjat/job-fit) · [live](https://akshit-job-fit.vercel.app) | Next.js + TypeScript, in-browser AI matching with Transformers.js in a Web Worker |
 
 #### Toolbox
 
