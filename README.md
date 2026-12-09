@@ -18,4 +18,4 @@ I build complete products across web, mobile and backend, from React interfaces 
 
 #### Toolbox
 
-React.js · Next.js · TypeScript · JavaScript (ES6+) · Redux · Context API · SCSS · React Native · Expo · Jest · React Testing Library · Playwright · Storybook · GitHub Actions · Node.js · Express · Python · Django · Django REST Framework · MongoDB · LLM integration · Cursor · Claude Code
+React.js · Next.js · TypeScript · JavaScript (ES6+) · Redux · Context API · SCSS · React Native · Expo · Jest · React Testing Library · Playwright · Storybook · GitHub Actions · Node.js · Express · Python · Django · Django REST Framework · MongoDB · Cursor · Claude Code
