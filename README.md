@@ -8,14 +8,14 @@ I build fast, reliable web and mobile products with React, from checkout and pay
 - 💼 LinkedIn: https://linkedin.com/in/akshitchoudhary4/
 - 📫 Email: ac26667@gmail.com
 
-#### What I'm building in public
+#### Projects
 
 | Project | What it shows |
 | --- | --- |
-| [portfolio](https://github.com/AKjat/portfolio) | Next.js App Router, TypeScript, SCSS modules, React Testing Library, CI |
-| Checkout Kit *(in progress)* | Multi-step checkout, promo rules, test-mode payments, Storybook, Playwright |
-| Job-fit helper *(in progress)* | Next.js server routes calling an LLM API safely, with structured output |
+| [portfolio](https://github.com/AKjat/portfolio) · [live](https://akshitchoudhary.vercel.app) | Next.js App Router, TypeScript, SCSS modules, React Testing Library, CI |
+| [checkout-kit](https://github.com/AKjat/checkout-kit) · [live](https://checkout-kit-puce.vercel.app) | Multi-step checkout, promo rules, Razorpay test-mode payments, Storybook, Playwright |
+| [job-fit](https://github.com/AKjat/job-fit) · [live](https://job-fit-gilt.vercel.app) | Next.js + TypeScript, in-browser AI matching with Transformers.js in a Web Worker |
 
 #### Toolbox
 
-React.js · Next.js · TypeScript · JavaScript (ES6+) · Redux · Context API · SCSS · React Native · Expo · Jest · React Testing Library · Storybook · GitHub Actions · Node.js · Cursor · Claude Code
+React.js · Next.js · TypeScript · JavaScript (ES6+) · Redux · Context API · SCSS · React Native · Expo · Jest · React Testing Library · Playwright · Storybook · GitHub Actions · Node.js · Cursor · Claude Code
