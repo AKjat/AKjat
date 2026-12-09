@@ -1,8 +1,8 @@
 ### Hi, I'm Akshit Choudhary 👋
 
-**Lead Frontend Developer** · React · Next.js · TypeScript · React Native
+**Full-Stack Developer** · React · Next.js · TypeScript · Node.js · Python & Django · React Native · AI
 
-I build fast, reliable web and mobile products with React, from checkout and payment flows to the tooling that helps a team ship them. I've spent 5+ years shipping production apps. Today I lead frontend development on a white-label ordering, loyalty and payments platform.
+I build complete products across web, mobile and backend, from React interfaces and checkout flows to APIs and AI-powered features. I've spent 5+ years shipping production apps. Today I lead frontend development on a white-label ordering, loyalty and payments platform.
 
 - 🌐 Portfolio: https://akshitchoudhary.vercel.app
 - 💼 LinkedIn: https://linkedin.com/in/akshitchoudhary4/
@@ -18,4 +18,4 @@ I build fast, reliable web and mobile products with React, from checkout and pay
 
 #### Toolbox
 
-React.js · Next.js · TypeScript · JavaScript (ES6+) · Redux · Context API · SCSS · React Native · Expo · Jest · React Testing Library · Playwright · Storybook · GitHub Actions · Node.js · Cursor · Claude Code
+React.js · Next.js · TypeScript · JavaScript (ES6+) · Redux · Context API · SCSS · React Native · Expo · Jest · React Testing Library · Playwright · Storybook · GitHub Actions · Node.js · Express · Python · Django · Django REST Framework · MongoDB · LLM integration · Cursor · Claude Code
